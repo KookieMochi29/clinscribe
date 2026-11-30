@@ -1,0 +1,265 @@
+/* Part D: profile setup, settings, and the approved patient portal. */
+.profile-page {
+  --profile-space: clamp(1.25rem, 2.5vw, 2rem);
+  padding-bottom: 4rem;
+}
+.profile-page .profile-heading { margin-bottom: 2rem; }
+.profile-page .profile-heading > p { color: var(--muted); margin-bottom: 0; max-width: 42rem; }
+.profile-page .account-hint { color: var(--muted); font-size: .9375rem; }
+.profile-page .account-error { color: var(--red); }
+.profile-page .account-saved { color: var(--approved); }
+.profile-page .profile-step-nav { margin-bottom: 2rem; }
+.profile-page .profile-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+}
+.profile-page .profile-steps li { min-width: 0; padding: 0 0 .75rem; }
+.profile-page .profile-steps button {
+  justify-content: start;
+  gap: .75rem;
+  padding: .25rem 0;
+  width: 100%;
+  text-align: start;
+  font-size: .9375rem;
+  color: var(--muted);
+}
+.profile-page .profile-steps button:hover:enabled { background: transparent; color: var(--blue); }
+.profile-page .profile-step-number {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  font-size: .875rem;
+  background: var(--surface);
+}
+.profile-page .profile-steps [aria-current='step'] button { color: var(--blue); font-weight: 600; }
+.profile-page .profile-steps [aria-current='step'] .profile-step-number {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--surface);
+}
+.profile-page .profile-workspace { display: grid; align-items: start; gap: 2rem; }
+.profile-page .profile-form { min-width: 0; background: var(--surface); border: 1px solid var(--rule); }
+.profile-page fieldset.profile-form-fields { margin: 0; padding: var(--profile-space); }
+.profile-page .profile-group:not([hidden]) ~ .profile-group:not([hidden]) { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+.profile-page .profile-group-heading { margin-bottom: 1.5rem; }
+.profile-page .profile-group-heading h2 { font-size: 1.75rem; }
+.profile-page .profile-group-heading .account-hint { margin-bottom: 0; }
+.profile-page .profile-group[hidden] { display: none; }
+.profile-page .profile-group > .ui-field { margin-bottom: 1.25rem; }
+.profile-page label.ui-field { display: grid; gap: .25rem; }
+.profile-page .ui-field input,
+.profile-page .ui-field select,
+.profile-page .account-custom input {
+  max-width: none;
+  padding: .625rem .75rem;
+  border: 1px solid var(--muted);
+  border-radius: var(--radius);
+  font: 400 1rem/1.5 var(--sans);
+  background: var(--surface);
+  color: var(--ink);
+}
+.profile-page :is(input, select)[aria-invalid='true'] { border-color: var(--red); }
+.profile-page .profile-account-email {
+  display: flex;
+  align-items: start;
+  gap: .75rem;
+  background: var(--page);
+  border: 1px solid var(--rule);
+  padding: 1rem;
+  margin-bottom: .5rem;
+}
+.profile-page .profile-account-email > svg { flex: none; margin-top: .25rem; color: var(--muted); }
+.profile-page .profile-account-email > div { min-width: 0; }
+.profile-page .profile-account-email span { display: block; font-size: .875rem; color: var(--muted); }
+.profile-page .profile-account-email strong { display: block; font-weight: 500; overflow-wrap: anywhere; }
+.profile-page .profile-account-email + .account-hint { margin-bottom: 1.5rem; font-size: .875rem; }
+.profile-page .profile-language { margin: 0; }
+.profile-page .profile-language legend { margin-bottom: .5rem; }
+.profile-page label.account-radio {
+  display: flex;
+  align-items: center;
+  min-height: 3.5rem;
+  gap: .75rem;
+  padding: .875rem 1rem;
+  margin: .75rem 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+}
+.profile-page .account-radio:has(input:checked) { border-color: var(--blue); background: var(--blue-wash); }
+.profile-page .account-radio input { flex: none; margin: 0; }
+.profile-page .profile-language-note { display: flex; align-items: center; gap: .75rem; margin: 1.5rem 0 0; }
+.profile-page .profile-language-note svg { flex: none; }
+.profile-page .profile-letterhead { margin-bottom: 2rem; }
+.profile-page .profile-letterhead legend,
+.profile-page .profile-sections legend { font-size: 1.125rem; margin-bottom: .5rem; }
+.profile-page .profile-letterhead-empty,
+.profile-page .profile-letterhead-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  min-height: 8.5rem;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  border: 1px dashed var(--muted);
+  color: var(--muted);
+  text-align: center;
+}
+.profile-page .profile-letterhead-empty svg { color: var(--blue); }
+.profile-page .profile-letterhead-image { border: 1px solid var(--rule); background: var(--page); }
+.profile-page .account-letterhead { max-height: 9rem; margin: 0; object-fit: contain; border: 0; }
+.profile-page .profile-file-label { font-size: .9375rem; }
+.profile-page input[type='file'] {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin-top: .5rem;
+  padding: .5rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  font: 400 .875rem/1.5 var(--sans);
+  color: var(--muted);
+}
+.profile-page input[type='file']::file-selector-button {
+  min-height: 2.75rem;
+  margin-right: .75rem;
+  padding: .5rem .75rem;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  font: 500 .875rem/1.3 var(--sans);
+  color: var(--blue);
+  background: var(--surface);
+  cursor: pointer;
+}
+.profile-page input[type='file']:disabled::file-selector-button { color: var(--muted); cursor: not-allowed; }
+.profile-page .profile-locked-fields { margin: 1rem 0 1.5rem; border-block: 1px solid var(--rule); }
+.profile-page .profile-locked-fields > div { padding: .75rem 0; }
+.profile-page .profile-locked-fields > div + div { border-top: 1px solid var(--rule); }
+.profile-page .profile-locked-fields dt { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .9375rem; }
+.profile-page .profile-locked-fields dt svg { flex: none; color: var(--muted); }
+.profile-page .profile-required { margin-inline-start: auto; color: var(--muted); font-size: .8125rem; font-weight: 400; }
+.profile-page .profile-locked-fields dd { margin: .25rem 0 0 1.5rem; color: var(--muted); font-size: .875rem; }
+.profile-page .account-sections { margin-bottom: 1.5rem; }
+.profile-page .account-sections li { flex-wrap: wrap; gap: .5rem; padding: .625rem 0; border-color: var(--rule); }
+.profile-page .profile-section-name { display: flex; align-items: baseline; gap: .75rem; flex: 1 1 8rem; min-width: 0; }
+.profile-page .profile-section-position { flex: none; width: 1.25rem; color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; }
+.profile-page .profile-section-actions { display: flex; flex: none; gap: .5rem; margin-inline-start: auto; }
+.profile-page .profile-section-actions button { padding: .5rem; }
+.profile-page .profile-section-up svg,
+.profile-page .profile-section-down svg { transform: rotate(90deg); }
+.profile-page .profile-section-remove { color: var(--muted); }
+.profile-page .profile-section-remove:hover:enabled { color: var(--red); background: var(--red-wash); }
+.profile-page .account-add { gap: .5rem; margin-bottom: 1.5rem; }
+.profile-page .account-add button { font-size: .875rem; padding: .5rem .75rem; }
+.profile-page .account-custom { gap: .75rem; }
+.profile-page .account-custom label { flex-basis: 12rem; min-width: 0; max-width: none; }
+.profile-page .account-custom button { flex: none; }
+.profile-page .profile-form-actions {
+  display: flex;
+  justify-content: end;
+  flex-wrap: wrap;
+  gap: .75rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+}
+.profile-page .profile-form-actions button { font-weight: 600; }
+.profile-page .account-saved { display: flex; align-items: center; gap: .5rem; margin: 1rem 0 0; }
+.profile-page .profile-preview { min-width: 0; padding: .5rem 0 0; }
+.profile-page .profile-preview .ui-paper-preview figcaption { margin-bottom: 1rem; }
+.profile-page .profile-preview-note { display: flex; align-items: start; gap: .5rem; color: var(--muted); font-size: .875rem; margin: 1.5rem 0 0; }
+.profile-page .profile-preview-note svg { flex: none; margin-top: .125rem; }
+.profile-page .ui-paper-details dd:empty { border-bottom: 1px solid var(--rule); }
+.profile-page .ui-paper-section p:empty { min-height: 1.75rem; }
+
+/* The patient column stays white and quiet, with the prescription as its focal object. */
+.portal-page { color: var(--ink); padding-block: 2rem 3rem; }
+.portal-page .portal-heading { margin-bottom: 2rem; }
+.portal-page .portal-heading h1 { margin-bottom: .35em; }
+.portal-page .portal-heading > p { color: var(--muted); max-width: 42rem; margin-bottom: 0; }
+.portal-page .portal-loading { display: flex; align-items: center; gap: .75rem; padding: 1.5rem 0; border-block: 1px solid var(--rule); }
+.portal-page .portal-loading svg { color: var(--blue); flex: none; }
+.portal-page .patient-error { color: var(--red); }
+.portal-page .ui-alert button { margin-top: .5rem; }
+.portal-page .portal-empty { padding: 2rem 0; }
+.portal-page .portal-empty > svg { color: var(--blue); margin-bottom: 1rem; }
+.portal-page .portal-empty > p { max-width: 40rem; color: var(--muted); margin-bottom: 0; }
+.portal-list-page { display: flex; flex-direction: column; min-height: calc(100dvh - 7rem); }
+.portal-page .portal-visits { margin: 0 0 2rem; }
+.portal-page .portal-visits a {
+  display: grid;
+  grid-template-columns: minmax(4.75rem, .8fr) minmax(0, 3fr) 1.25rem;
+  align-items: center;
+  gap: 1rem;
+  min-height: 7rem;
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid var(--rule);
+  border-inline-start: 4px solid transparent;
+  color: var(--ink);
+  text-decoration: none;
+}
+.portal-page .portal-visits li:first-child a { background: var(--blue-wash); border-inline-start-color: var(--blue); border-radius: 3px 3px 0 0; }
+.portal-page .portal-visits a:hover { background: var(--page); }
+.portal-page .portal-visits a:hover .portal-visit-doctor strong { text-decoration: underline; text-underline-offset: .2em; }
+.portal-page .portal-visit-date { align-self: stretch; display: flex; flex-direction: column; justify-content: center; border-inline-end: 1px solid var(--rule); padding-inline-end: 1rem; }
+.portal-page .portal-visit-date strong { font-size: 1.125rem; font-weight: 600; white-space: nowrap; }
+.portal-page .portal-visit-date > span { color: var(--muted); }
+.portal-page .portal-visit-doctor { display: flex; flex-direction: column; min-width: 0; gap: .125rem; }
+.portal-page .portal-visit-doctor strong { font-size: 1.125rem; line-height: 1.3; }
+.portal-page .portal-visit-doctor > span { color: var(--muted); }
+.portal-page .portal-visit-doctor .portal-visit-time { font-size: .8125rem; margin-top: .125rem; }
+.portal-page .portal-visits a > svg { flex: none; color: var(--blue); }
+.portal-page .portal-list-note { display: flex; align-items: start; gap: .75rem; margin: auto 0 0; padding-top: 2rem; color: var(--muted); max-width: 34rem; }
+.portal-page .portal-list-note > svg { flex: none; margin-top: .125rem; }
+.portal-page .portal-back { margin: 0 0 1.25rem; }
+.portal-page .portal-back a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; font-weight: 500; text-decoration: none; }
+.portal-page .portal-back a:hover { text-decoration: underline; }
+.portal-page .portal-visit-heading { margin-bottom: 1.5rem; }
+.portal-page .portal-visit-heading > p { font-size: 1.125rem; }
+.portal-page .portal-visit-heading .portal-doctor-meta { margin-top: .75rem; font-size: .875rem; }
+.portal-page .portal-visit-heading .portal-approval-note { font-size: .875rem; margin-top: 1rem; }
+.portal-page .portal-summary { padding: 1.25rem 0; border-top: 1px solid var(--rule); }
+.portal-page .portal-summary h2 { font-size: clamp(1.5rem, 3vw, 1.875rem); margin-bottom: .5rem; }
+.portal-page .portal-summary h3 { font: 600 1rem/1.5 var(--sans); letter-spacing: 0; margin: 0; }
+.portal-page .portal-summary-section + .portal-summary-section { margin-top: 1rem; }
+.portal-page .patient-text { color: var(--muted); min-height: 1.5em; margin: 0; white-space: pre-wrap; }
+.portal-page .patient-text:empty { border-bottom: 1px solid var(--rule); max-width: 28rem; }
+.portal-page .portal-prescription { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: .25rem; }
+.portal-page .portal-prescription figcaption { font: 600 clamp(1.5rem, 3vw, 1.875rem)/1.2 var(--serif); letter-spacing: -.025em; margin-bottom: 1.25rem; }
+.portal-page .portal-download { margin-top: 2rem; }
+.portal-page .portal-download > button { width: 100%; font-weight: 600; gap: .75rem; }
+.portal-page .portal-download > [role='status'] { margin-top: .75rem; }
+.portal-page .patient-disclosure { padding: 0; margin: 1rem 0 0; border: 0; color: var(--muted); background: transparent; font-size: .875rem; text-align: center; }
+
+@media (min-width: 64rem) {
+  .profile-page .profile-workspace { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 3rem); }
+  .profile-page .profile-preview { position: sticky; top: 2rem; }
+  .portal-page { padding-top: 2.75rem; }
+  .portal-page .portal-visits a { min-height: 7.5rem; padding: 1.5rem; }
+}
+@media (max-width: 39.99rem) {
+  .profile-page { padding-top: 1.5rem; }
+  .profile-page .profile-heading { margin-bottom: 1.5rem; }
+  .profile-page .profile-steps { gap: .5rem; }
+  .profile-page .profile-steps button { flex-direction: column; align-items: start; gap: .5rem; font-size: .8125rem; }
+  .profile-page .profile-step-number { width: 1.75rem; height: 1.75rem; }
+  .profile-page .profile-form-actions > button { flex: 1 1 auto; }
+  .profile-page .profile-form-actions > button:only-child { width: 100%; }
+  .profile-page .profile-required { margin-inline-start: 0; }
+  .profile-page .profile-letterhead-empty { font-size: .875rem; padding: 1.25rem 1rem; }
+  .profile-page .profile-preview { padding-top: 0; }
+  .portal-page .portal-visits a { grid-template-columns: 4.75rem minmax(0, 1fr) 1rem; gap: .75rem; padding-inline: .75rem; }
+  .portal-page .portal-visit-date { padding-inline-end: .5rem; }
+  .portal-page .portal-visit-doctor strong { font-size: 1.0625rem; }
+  .portal-page .portal-visit-doctor > span { font-size: .9375rem; }
+}

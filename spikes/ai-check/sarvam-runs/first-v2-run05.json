@@ -1,0 +1,45 @@
+{
+  "run": 5,
+  "prompt": "v2",
+  "transcript": "first",
+  "temperature": 0.2,
+  "effort": "low",
+  "strict": false,
+  "maxTokens": 16384,
+  "ms": 19831,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 8848,
+    "prompt_tokens": 10297,
+    "total_tokens": 19145,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 8225,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 10272
+    }
+  },
+  "matchesShape": true,
+  "draft": {
+    "prescription": {
+      "symptoms": "Sore throat for five days and dry cough. No fever.",
+      "history": "Taking Amlodipine 5 mg daily in the morning for blood pressure. Allergy to Penicillin. No asthma. Stomach burning with Ibuprofen. Travelled to Jaipur last month for a wedding. Works on computer with meetings all day and full-day AC exposure. Commutes approximately 45 minutes one side by metro with construction dust on the way. Eats home food and takes tiffin to office. Eats outside food 2-3 times a month. Sleeps about 7 hours. Lives with wife, two children, and mother. No pet. Sometimes walks in park in morning but not daily. Tension increases at month end. Drinks 2 cups of tea per day and coffee very little. Looks at phone or screen a little before sleep. Drinks about 2-3 liters of water per day, more in summer.",
+      "vitals": "",
+      "diagnosis": "Possibly viral infection, but not confirmed.",
+      "medicines": "Cetirizine 5 mg at night for five days. Paracetamol 650 mg only when there is pain, not more than three times a day. Do not take Cetirizine 10 mg.",
+      "tests": "",
+      "advice": "Gargle with warm salt water. Antibiotic is not needed.",
+      "follow-up": "If no relief in three days, return after three days."
+    },
+    "doctorSummary": "The patient reported sore throat for five days and dry cough. The doctor took a detailed history including travel to Jaipur last month, computer work with full-day AC, a 45-minute metro commute with construction dust, home food with tiffin, sleep of about seven hours, and living with wife, two children, and mother. The patient reported taking Amlodipine 5 mg daily for blood pressure, penicillin allergy, no asthma, and stomach burning with Ibuprofen. The doctor said a possible viral infection is possible but it is not confirmed. The doctor prescribed Cetirizine 5 mg at night for five days, Paracetamol 650 mg only when there is pain and not more than three times a day, advised against Cetirizine 10 mg due to sleepiness, stated that an antibiotic is not needed, and advised gargling with warm salt water.",
+    "patientSummary": "The patient reported sore throat for five days and dry cough, and no fever. The doctor said a possible viral infection is possible but it is not confirmed. The patient was told to take Cetirizine 5 mg at night for five days and Paracetamol 650 mg only when there is pain and not more than three times a day. The patient was told not to take Cetirizine 10 mg because it causes excessive sleepiness and that an antibiotic is not needed. The patient was advised to gargle with warm salt water. The patient was told to return after three days if there is no relief in three days.",
+    "speakerRoles": {
+      "doctor": "0",
+      "patient": "1"
+    }
+  }
+}

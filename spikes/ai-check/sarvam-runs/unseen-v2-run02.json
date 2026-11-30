@@ -1,0 +1,45 @@
+{
+  "run": 2,
+  "prompt": "v2",
+  "transcript": "unseen",
+  "temperature": 0.2,
+  "effort": "low",
+  "strict": false,
+  "maxTokens": 16384,
+  "ms": 55347,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 9900,
+    "prompt_tokens": 10250,
+    "total_tokens": 20150,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 9474,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 10240
+    }
+  },
+  "matchesShape": true,
+  "draft": {
+    "prescription": {
+      "symptoms": "Headache for 10 days and blocked nose. No cough or vomiting.",
+      "history": "Takes Thyroxine 50 microgram daily empty stomach for thyroid. Allergic to Sulfa drugs. Aspirin causes dizziness. No diabetes. No pet at home.",
+      "vitals": "",
+      "diagnosis": "Possible sinus infection, not confirmed.",
+      "medicines": "Levocetirizine 5 mg at night for 7 days. Paracetamol 500 mg only when there is head pain, not more than three times a day.",
+      "tests": "No scan needed.",
+      "advice": "Take steam twice a day. Do not take Ibuprofen.",
+      "follow-up": "Come back in 5 days. If fever comes then come immediately."
+    },
+    "doctorSummary": "The patient presented with a 10-day history of headache and blocked nose. The doctor elicited a history including Thyroxine 50 microgram taken daily empty stomach for thyroid, Sulfa drug allergy, prior dizziness with Aspirin, and no diabetes. The doctor considered a possible sinus infection, though it is not confirmed. The doctor prescribed Levocetirizine 5 mg at night for 7 days and Paracetamol 500 mg only when there is head pain, not more than three times a day, after the patient reported prior stomach pain with Ibuprofen. The doctor advised steam twice a day and follow-up in 5 days, with immediate return if fever develops.",
+    "patientSummary": "The patient was seen for a 10-day headache and blocked nose. The diagnosis of possible sinus infection is not confirmed. The patient was told to take Levocetirizine 5 mg at night for 7 days and Paracetamol 500 mg only when there is head pain, not more than three times a day. The patient was told not to take Ibuprofen. The patient was advised to take steam twice a day. The patient was told to return in 5 days and immediately if fever occurs.",
+    "speakerRoles": {
+      "doctor": "0",
+      "patient": "1"
+    }
+  }
+}

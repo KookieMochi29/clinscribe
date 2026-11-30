@@ -1,0 +1,45 @@
+{
+  "run": 1,
+  "prompt": "v2",
+  "transcript": "unseen",
+  "temperature": 0.2,
+  "effort": "low",
+  "strict": false,
+  "maxTokens": 16384,
+  "ms": 48677,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 11164,
+    "prompt_tokens": 10250,
+    "total_tokens": 21414,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 10675,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 672
+    }
+  },
+  "matchesShape": true,
+  "draft": {
+    "prescription": {
+      "symptoms": "Headache for 10 days and blocked nose. No cough or vomiting. Sleep is fine about 7 hours. Sometimes walks in the park in the morning but not daily. Tension at month end. Works in AC all day. Commute is about 45 minutes one way by metro. Outside food 2 3 times a month. Water intake about 2 3 liters. Diet is home food with tiffin at noon. Tea 2 cups and coffee very little. Dust exposure due to construction on the way. Recent travel to Jaipur last month.",
+      "history": "Takes Thyroxine 50 microgram daily morning empty stomach for thyroid. No diabetes. No pet at home. Allergy to Sulfa medicines. Aspirin causes dizziness.",
+      "vitals": "",
+      "diagnosis": "Sinus infection is possible but not confirmed.",
+      "medicines": "Levocetirizine 5 mg at night for 7 days. Paracetamol 500 mg only when headache, not more than 3 times a day.",
+      "tests": "No scan needed currently.",
+      "advice": "Do not take Ibuprofen. Take steam twice a day.",
+      "follow-up": "Return after 5 days. If fever comes, return immediately."
+    },
+    "doctorSummary": "The patient presented with a 10-day history of headache and nasal blockage. The doctor reviewed sleep, exercise, AC exposure, work-related tension, commute, diet, tea and coffee intake, dust exposure, recent travel, family composition, thyroid medication use, allergies, and adverse drug reactions. The doctor said sinus infection is possible but not confirmed, that no scan is needed, and prescribed Levocetirizine and Paracetamol while advising against Ibuprofen and recommending steam. Follow-up was arranged for 5 days with instructions to return sooner if fever develops.",
+    "patientSummary": "The patient reported headache for 10 days and blocked nose. The doctor said sinus infection is possible but not confirmed. The patient was prescribed Levocetirizine 5 mg at night for 7 days and Paracetamol 500 mg only when headache occurs, not more than 3 times a day. The patient was told not to take Ibuprofen, to take steam twice a day, to return after 5 days, and to return immediately if fever develops.",
+    "speakerRoles": {
+      "doctor": "0",
+      "patient": "1"
+    }
+  }
+}

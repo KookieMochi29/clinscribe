@@ -1,0 +1,102 @@
+/* Patient sign-in, the Prescription list and one Prescription. */
+
+.patient-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #d5e0e1;
+}
+
+.patient-bar-user {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+
+.patient-bar .patient-error {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.patient {
+  overflow-wrap: anywhere;
+}
+
+.patient label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.patient input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 28rem;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+/* Large enough to press on a phone. */
+.patient button,
+.patient-bar button {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  font: inherit;
+}
+
+.patient-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.patient-error {
+  color: #a4161a;
+}
+
+.patient-list {
+  padding: 0;
+  list-style: none;
+}
+
+.patient-list a {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #d5e0e1;
+  color: inherit;
+}
+
+.patient-disclosure {
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid #2c7a7b;
+  background: #eef7f7;
+}
+
+.patient-details {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+}
+
+/* Each label and value pair sits in the two columns of the grid. */
+.patient-details > div {
+  display: contents;
+}
+
+.patient-details dt {
+  font-weight: 600;
+}
+
+.patient-details dd {
+  margin: 0;
+}
+
+/* The Doctor's line breaks are part of the Prescription. */
+.patient-text {
+  white-space: pre-wrap;
+}

@@ -1,0 +1,138 @@
+/* Sign-in, setup and the bar above every Doctor screen. */
+
+.doctor-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #d5e0e1;
+}
+
+.doctor-bar nav {
+  display: flex;
+  gap: 1rem;
+  margin-right: auto;
+}
+
+.doctor-bar-user {
+  overflow-wrap: anywhere;
+}
+
+.doctor-bar .account-error {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.account label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.account fieldset {
+  min-width: 0;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  border: 0;
+}
+
+.account legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.account input:not([type='radio'], [type='file']),
+.account select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 28rem;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+.account button,
+.doctor-bar button {
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+}
+
+.account input[type='file'] {
+  display: block;
+  max-width: 100%;
+  margin-top: 0.25rem;
+}
+
+.account .account-radio {
+  margin-bottom: 0.25rem;
+}
+
+.account-hint {
+  margin: 0.25rem 0 0.75rem;
+  color: #4a6165;
+}
+
+.account-error {
+  color: #a4161a;
+}
+
+.account-saved {
+  color: #14663a;
+}
+
+.account-sections {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.account-sections li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #d5e0e1;
+  overflow-wrap: anywhere;
+}
+
+.account-sections .account-hint {
+  margin: 0;
+}
+
+.account-add {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.account-custom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.5rem;
+}
+
+.account .account-custom label {
+  flex: 1 1 14rem;
+  max-width: 28rem;
+  margin: 0;
+}
+
+.account-letterhead {
+  display: block;
+  max-width: 100%;
+  max-height: 14rem;
+  margin: 0.5rem 0;
+  border: 1px solid #d5e0e1;
+}
+
+.account-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

@@ -1,0 +1,28 @@
+{
+  "run": 8,
+  "prompt": "v2",
+  "transcript": "first",
+  "temperature": 0.2,
+  "effort": "low",
+  "strict": false,
+  "maxTokens": 16384,
+  "ms": 49828,
+  "finishReason": "length",
+  "usage": {
+    "completion_tokens": 16384,
+    "prompt_tokens": 10297,
+    "total_tokens": 26681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 16383,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 10272
+    }
+  },
+  "matchesShape": false,
+  "draft": null
+}

@@ -1,0 +1,12 @@
+# Run:  docker compose up --build   then open http://localhost:8080
+# Compose reads .env only to fill the three values below. Secret keys are never passed in.
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_APPWRITE_ENDPOINT: ${VITE_APPWRITE_ENDPOINT:-}
+        VITE_APPWRITE_PROJECT_ID: ${VITE_APPWRITE_PROJECT_ID:-}
+        VITE_USE_SAMPLE_DATA: ${VITE_USE_SAMPLE_DATA:-}
+    ports:
+      - "127.0.0.1:8080:80"

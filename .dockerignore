@@ -1,0 +1,17 @@
+# .env holds secret keys, and Vite would read it during the build.
+**/.env
+**/.env.*
+.git
+.scratch
+**/node_modules
+dist
+dist-functions
+**/*.log
+**/.DS_Store
+**/*.wav
+**/*.mp3
+**/*.m4a
+**/*.webm
+**/*.ogg
+**/*.flac
+**/*.mp4

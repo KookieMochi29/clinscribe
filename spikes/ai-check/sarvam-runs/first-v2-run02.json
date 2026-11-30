@@ -1,0 +1,45 @@
+{
+  "run": 2,
+  "prompt": "v2",
+  "transcript": "first",
+  "temperature": 0.2,
+  "effort": "low",
+  "strict": false,
+  "maxTokens": 16384,
+  "ms": 39981,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 6973,
+    "prompt_tokens": 10297,
+    "total_tokens": 17270,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 6327,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 10272
+    }
+  },
+  "matchesShape": true,
+  "draft": {
+    "prescription": {
+      "symptoms": "Throat pain for 5 days and dry cough; no fever.",
+      "history": "Amlodipine 5 mg daily morning for blood pressure. Penicillin allergy. No asthma. Ibuprofen causes stomach burning. Travel to Jaipur last month. Construction dust exposure on the way to work. Works on computer all day in AC with daily meetings. Drinks about 2 3 liter water per day. Eats home food, tiffin from home, and eats outside 2 3 times per month. Tension at month-end. Sleep about 7 hours. No pet. Lives with Wife, two children, and mother. Sometimes walks in park, not daily. 2 cups tea daily, coffee very little. Screen time before sleep some.",
+      "vitals": "",
+      "diagnosis": "Possible viral infection, not confirmed.",
+      "medicines": "Paracetamol 650 mg only when there is pain, not more than 3 times a day. Cetirizine 5 mg at night for 5 days. Do not take Cetirizine 10 mg.",
+      "tests": "",
+      "advice": "Gargle with lukewarm salt water. Antibiotics are not needed. Do not take Cetirizine 10 mg because it causes sleepiness; take 5 mg instead.",
+      "follow-up": "If no relief in 3 days, return after 3 days."
+    },
+    "doctorSummary": "The patient reported a five-day history of throat pain and dry cough. The doctor elicited a history including travel to Jaipur last month, computer work in AC, construction dust exposure, no pet, no asthma, penicillin allergy, and an adverse reaction to Ibuprofen causing stomach burning. The patient was already taking Amlodipine 5 mg daily for blood pressure. The doctor noted a possible but unconfirmed viral infection. The doctor prescribed Paracetamol 650 mg for pain and Cetirizine 5 mg at night for five days, advising against Cetirizine 10 mg due to drowsiness. The doctor advised gargling with lukewarm salt water and stated that antibiotics are not needed. The doctor instructed the patient to return in three days if there is no relief.",
+    "patientSummary": "The patient complained of throat pain for 5 days and dry cough. The doctor said a possible viral infection is possible but not confirmed. The patient was told to take Paracetamol 650 mg only when there is pain, not more than 3 times a day, and Cetirizine 5 mg at night for 5 days, and not to take Cetirizine 10 mg because it causes sleepiness. The patient was told to gargle with lukewarm salt water. The doctor said antibiotics are not needed. The patient was told to return in 3 days if there is no relief.",
+    "speakerRoles": {
+      "doctor": "0",
+      "patient": "1"
+    }
+  }
+}

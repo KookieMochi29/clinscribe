@@ -1,0 +1,45 @@
+{
+  "run": 10,
+  "prompt": "v2",
+  "transcript": "first",
+  "temperature": 0.2,
+  "effort": "low",
+  "strict": false,
+  "maxTokens": 16384,
+  "ms": 48721,
+  "finishReason": "stop",
+  "usage": {
+    "completion_tokens": 10865,
+    "prompt_tokens": 10297,
+    "total_tokens": 21162,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 10185,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 10272
+    }
+  },
+  "matchesShape": true,
+  "draft": {
+    "prescription": {
+      "symptoms": "throat pain and dry cough for 5 days; no fever; stomach burning with Ibuprofen",
+      "history": "Amlodipine 5 mg daily in the morning for BP; Penicillin allergy; no asthma; no pet at home; travel to Jaipur last month for a wedding; computer work with meetings all day; commute approximately 45 minutes by metro one side; construction dust on the way; drinks approximately 2-3 liters water daily; eats home food and takes tiffin to office; eats outside 2-3 times a month; sleeps approximately 7 hours; tension increases at month end; drinks 2 cups tea daily with coffee very less; looks at phone or screen a little before sleep; sometimes walks in park in morning, not daily; AC all day at office; reports that allergy medication causes excessive sleepiness",
+      "vitals": "",
+      "diagnosis": "possibly viral infection, but not confirmed",
+      "medicines": "Paracetamol 650 mg only when there is pain, not more than 3 times a day. Cetirizine 5 mg at night for 5 days; do not take Cetirizine 10 mg.",
+      "tests": "",
+      "advice": "Gargle with warm salt water. Antibiotic is not needed.",
+      "follow-up": "If no relief in 3 days, return after 3 days."
+    },
+    "doctorSummary": "The doctor evaluated a patient reporting throat pain and dry cough for 5 days, no fever, and stomach burning with Ibuprofen. The patient has a history of Amlodipine 5 mg for blood pressure, penicillin allergy, no asthma, no pet at home, and reports that allergy medication causes excessive sleepiness. The patient commutes approximately 45 minutes by metro one side through construction dust, works on a computer with meetings all day in AC, eats home food, drinks 2-3 liters of water daily, sleeps approximately 7 hours, and experiences tension at month end. The doctor considered a possibly viral infection that is not confirmed, prescribed Paracetamol 650 mg only when there is pain not more than 3 times a day and Cetirizine 5 mg at night for 5 days, and advised gargling with warm salt water and that antibiotics are not needed.",
+    "patientSummary": "The patient presented with a 5-day history of throat pain and dry cough, no fever, and stomach burning with Ibuprofen, and reported that allergy medication causes excessive sleepiness. The diagnosis is possibly viral infection but not confirmed. The patient was prescribed Paracetamol 650 mg only when there is pain, not more than 3 times a day, and Cetirizine 5 mg at night for 5 days, and was told not to take Cetirizine 10 mg. The patient was advised to gargle with warm salt water and was told antibiotics are not needed. If there is no relief in 3 days, the patient should return after 3 days.",
+    "speakerRoles": {
+      "doctor": "0",
+      "patient": "1"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+@import '@fontsource/ibm-plex-sans/latin-400.css';
+@import '@fontsource/ibm-plex-sans/latin-500.css';
+@import '@fontsource/ibm-plex-sans/latin-600.css';
+
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2') format('woff2');
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --page: #f5f6f4;
+  --surface: #fff;
+  --ink: #1c2230;
+  --muted: #545e70;
+  --rule: #d8dce4;
+  --blue: #23418a;
+  --blue-wash: #e9edf7;
+  --night: #18233d;
+  --check-wash: #ffefc9;
+  --check-ink: #724800;
+  --check-mark: #e3a21a;
+  --approved: #27603f;
+  --approved-wash: #e5f1e8;
+  --red: #9e2b22;
+  --red-wash: #fbe9e6;
+  --sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --gutter: clamp(1rem, 3vw, 2.75rem);
+  --target: 2.75rem;
+  --radius: 5px;
+  --paper-shadow: 0 2px 3px #1c223019, 0 6px 13px -5px #1c223044;
+}

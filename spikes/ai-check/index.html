@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClinScribe · AI service check</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/browser.js"></script>
+</head>
+<body>
+<main>
+  <header><p class="eyebrow">CLINSCRIBE / TICKET 02 / LOCAL SPIKE</p><h1>One visit. Two checks.</h1><p class="intro">Record a made-up conversation. Check what Nova-3 heard, then what Groq wrote.</p></header>
+  <aside>Fictional consultations only. Nothing here is approved or shared with a Patient. Audio stays in this tab until transcription succeeds or you delete it; refreshing loses it. Failed audio can be retried.</aside>
+  <section aria-labelledby="prepare-title">
+    <div class="section-heading"><span class="step">01</span><h2 id="prepare-title">Prepare the visit</h2></div>
+    <p>Speak for 3–5 minutes in Hindi and English. Use two people if possible. Include medicine names, an explicit negative, and leave some fields unspoken so we can check for invented details.</p>
+    <p id="config" role="status">Checking server configuration…</p>
+    <div class="columns">
+      <label>Spoken language<select id="language"><option value="multi">Hindi + English</option><option value="en">English</option></select></label>
+      <label>People speaking<select id="people"><option value="1">One — speaker labels and roles untested</option><option value="2">Two — Doctor and Patient</option></select></label>
+    </div>
+    <label>Doctor's Sections · one title per line<textarea id="sections" rows="4">symptoms
+history
+vitals
+diagnosis
+medicines
+tests
+advice
+follow-up</textarea></label>
+    <label>Reference facts · optional, for your own comparison<textarea id="reference" rows="3" placeholder="Note exact medicine names and instructions you plan to say; fields you will deliberately leave blank. This is not sent to either service."></textarea></label>
+    <label class="check"><input type="checkbox" id="consent">I confirm the Patient agreed to recording and this is a made-up consultation.</label>
+  </section>
+  <section aria-labelledby="record-title">
+    <div class="section-heading"><span class="step">02</span><h2 id="record-title">Record, then process</h2><output id="timer">00:00</output></div>
+    <div class="actions"><button id="record" disabled>Start recording</button><button id="stop" disabled>Stop recording</button><button id="process" disabled>Transcribe & draft</button><button id="delete" class="secondary" disabled>Delete audio</button></div>
+    <p id="status" role="status" aria-live="polite">Confirm consent to begin. Recording stops automatically at 15 minutes.</p>
+    <audio id="playback" controls hidden aria-label="Recording playback"></audio>
+    <pre id="metrics" aria-label="Run measurements">No run yet.</pre>
+  </section>
+  <div class="columns results">
+    <section aria-labelledby="transcript-title"><h2 id="transcript-title">Transcript</h2><p class="caption">Raw speaker labels and script from Nova-3 · Doctor only</p><pre id="transcript">Waiting for a recording.</pre></section>
+    <section aria-labelledby="draft-title"><h2 id="draft-title">Draft</h2><p class="caption">Strict structure · English · Requires Doctor review</p><pre id="draft">Waiting for a Transcript.</pre></section>
+  </div>
+  <section aria-labelledby="assess-title">
+    <div class="section-heading"><span class="step">03</span><h2 id="assess-title">Judge the result</h2></div>
+    <p>Compare the output with what you actually said. Shape validation cannot judge accuracy.</p>
+    <div class="columns">
+      <label>Medicine names, doses and instructions<textarea id="medicines" rows="3" placeholder="Expected → heard → drafted; list errors or write ‘all correct’."></textarea></label>
+      <label>Speaker labels and inferred roles<textarea id="roles" rows="3" placeholder="Which numbered speaker was the Doctor? Any swaps? One person = untested."></textarea></label>
+      <label>Missing, invented or non-English Draft details<textarea id="accuracy" rows="3" placeholder="Were unspoken Sections blank? Negatives preserved? Summaries faithful and English?"></textarea></label>
+      <label>Hindi Transcript script and other observations<textarea id="script" rows="3" placeholder="Devanagari, Latin transliteration or mixed? Did code switching work?"></textarea></label>
+    </div>
+    <p>From your <a href="https://console.groq.com/settings/limits" target="_blank" rel="noreferrer">Groq account Limits page</a>, enter the two limits that response headers do not establish. No keys needed.</p>
+    <div class="columns"><label>Requests per minute (RPM)<input id="rpm" type="number" min="1" placeholder="Unverified"></label><label>Tokens per day (TPD)<input id="tpd" type="number" min="1" placeholder="Unverified"></label></div>
+    <label>Overall verdict<select id="verdict"><option value="pending">Pending human review</option><option value="pass">Pass for this sample only</option><option value="fail">Fail — stop tickets 05 and 07</option></select></label>
+    <div class="actions"><button id="export" class="secondary" disabled>Download result notes (no audio)</button></div>
+    <p class="caption">Share the result notes to finish ticket 02. A 3–5 minute pass does not prove a 15-minute visit works.</p>
+  </section>
+  <footer>Nova-3 · diarize_model=latest · mip_opt_out=true → Groq openai/gpt-oss-120b · strict output · low reasoning</footer>
+</main>
+</body>
+</html>
